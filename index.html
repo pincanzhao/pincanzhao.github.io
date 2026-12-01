@@ -98,6 +98,7 @@
 <!-- ========== News ========== -->
 <h3>News</h3>
 
+<div class="news-scroll" id="newsScroll">
 <ul>
 <li><b class="red-text">Congratulations!</b> <span class="news-date">Dec. 2026</span> Our paper &ldquo;EgoWatch: Anchor-Free Detection and Repair of a Faulty Ego Agent in Collaborative Perception&rdquo; was accepted by <b><i>AAAI 2027</i></b>!</li>
 <li><span class="news-date">Sep. 2026</span> Dr. Zhao will serve as an <b>Instructor</b> in the Department of Electrical and Computer Engineering, Western University, teaching <b><i>SE 3310: Theoretical Foundations of Software Engineering</i></b>, a third-year core course with 130+ students.</li>
@@ -127,6 +128,8 @@
 <li><span class="news-date">Oct. 2022</span> Our paper &ldquo;Blockchain-Enabled Conditional Decentralized Vehicular Crowdsensing System&rdquo; was published in <b><i>IEEE Transactions on Intelligent Transportation Systems</i></b>, vol. 23, no. 10, pp. 18937-18950.</li>
 <li><span class="news-date">Nov. 2020</span> Our paper &ldquo;Blockchain-Enabled Targeted Information Dissemination Framework for Transportation&rdquo; was published in <b><i>IEEE VTC2020-Fall</i></b>, Victoria, BC, Canada.</li>
 </ul>
+<div class="news-fade" id="newsFade"></div>
+</div>
 
 <hr>
 
@@ -191,6 +194,45 @@
 </tr>
 </table>
 <p class="last-updated">Last Updated: Dec. 2026</p>
+
+<script>
+(function () {
+  var box = document.getElementById('newsScroll');
+  if (!box) return;
+  var list = box.querySelector('ul');
+  var fade = document.getElementById('newsFade');
+  var VISIBLE = 10;
+
+  function items() {
+    return list ? list.children : [];
+  }
+
+  function setHeight() {
+    var li = items();
+    if (li.length <= VISIBLE) {
+      box.style.maxHeight = 'none';
+      if (fade) fade.style.display = 'none';
+      return;
+    }
+    /* First 10 items fully visible; the fade covers only a sliver of item 11. */
+    var fadeH = fade ? fade.offsetHeight : 0;
+    box.style.maxHeight = (li[VISIBLE].offsetTop + fadeH) + 'px';
+    if (fade) fade.style.display = '';
+    updateFade();
+  }
+
+  function updateFade() {
+    if (!fade) return;
+    var atBottom = box.scrollTop + box.clientHeight >= box.scrollHeight - 4;
+    fade.style.opacity = atBottom ? '0' : '1';
+  }
+
+  box.addEventListener('scroll', updateFade);
+  window.addEventListener('resize', setHeight);
+  window.addEventListener('load', setHeight);
+  setHeight();
+})();
+</script>
 
 </body>
 </html>
