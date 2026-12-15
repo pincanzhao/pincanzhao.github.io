@@ -4,8 +4,8 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dr. Pincan Zhao's Homepage - Research</title>
-<meta name="description" content="Research of Pincan Zhao: trustworthy cooperative autonomy for networked autonomous systems. Making cooperation work (cooperative perception, communication, optimization, learning) and making it trustworthy (resilience, security, privacy, accountability).">
-<link rel="stylesheet" href="style.css?v=20261214">
+<meta name="description" content="Research of Pincan Zhao: trustworthy cooperative autonomy for networked autonomous systems. Cooperative autonomy (cooperative perception, optimization and learning) and trustworthy autonomy (resilient cooperation, security and privacy).">
+<link rel="stylesheet" href="style.css?v=20261215">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
@@ -60,10 +60,10 @@
 
 <p class="research-vision">I study how autonomous machines that differ in sensors, models, and owners can perceive, decide, and act together over real networks, and how that cooperation can be trusted.</p>
 
-<p>A single autonomous machine is limited by what its own sensors can see and what its own computer can decide. Vehicles, robots, drones, and roadside sensors that cooperate over a network can see around occlusions, cover larger areas, and act as a team. Cooperation also brings new problems: bandwidth and computing are limited, a teammate may be faulty or malicious, and the machines may belong to different organizations that do not fully trust one another. My research therefore asks two questions that I treat as equally important: how to <b>make cooperation work</b>, and how to <b>make cooperation trustworthy</b>. So far, I have studied both in connected and autonomous vehicles and roadside infrastructure. I am now extending them to mixed teams of vehicles, drones, and robots, and from shared perception to joint decision-making. (<a href="https://scholar.google.com/citations?user=CGkJfZgAAAAJ&hl=en">Google Scholar Profile</a>)</p>
+<p>A single autonomous machine is limited by what its own sensors can see and what its own computer can decide. Vehicles, robots, drones, and roadside sensors that cooperate over a network can see around occlusions, cover larger areas, and act as a team. Cooperation also brings new problems: bandwidth and computing are limited, a teammate may be faulty or malicious, and the machines may belong to different organizations that do not fully trust one another. My research therefore has two parts that I treat as equally important: <b>cooperative autonomy</b>, which is about making cooperation work, and <b>trustworthy autonomy</b>, which is about making that cooperation resilient, secure, private, and accountable. So far, I have studied both in connected and autonomous vehicles and roadside infrastructure. I am now extending them to mixed teams of vehicles, drones, and robots, and from shared perception to joint decision-making. (<a href="https://scholar.google.com/citations?user=CGkJfZgAAAAJ&hl=en">Google Scholar Profile</a>)</p>
 
-<a class="research-figure" href="research-vision.svg" title="Open the figure at full size"><img src="research-vision.svg?v=4" alt="Research overview: trustworthy cooperative autonomy for networked autonomous systems. Question 1, making cooperation work, covers cooperative perception and communication, and optimization and learning. Question 2, making cooperation trustworthy, covers resilient cooperation, and security, privacy and accountability. Below, a car, a bus, a delivery robot, a roadside unit, a drone, and an autonomous shuttle share sensing data over wireless links and receive trusted joint actions"></a>
-<p class="fig-caption">Two questions, four research directions: making cooperation among networked autonomous systems work, and making it trustworthy.</p>
+<a class="research-figure" href="research-vision.svg" title="Open the figure at full size"><img src="research-vision.svg?v=5" alt="Research overview: trustworthy cooperative autonomy for networked autonomous systems. Part 1, cooperative autonomy (making cooperation work), covers cooperative perception, and optimization and learning. Part 2, trustworthy autonomy (making cooperation trustworthy), covers resilient cooperation, and security and privacy. Below, a car, a bus, a delivery robot, a roadside unit, a drone, and an autonomous shuttle share sensing data over wireless links and receive trusted joint actions"></a>
+<p class="fig-caption">Two parts, four research directions: cooperative autonomy makes cooperation among networked autonomous systems work, and trustworthy autonomy makes it resilient, secure, private, and accountable.</p>
 
 <hr>
 
@@ -84,16 +84,16 @@
 
 <section class="half">
 <div class="half-head">
-<h4><span class="q-badge">1</span>Making Cooperation Work</h4>
-<p class="half-q">What should each machine share, with whom, and when? Where should sensors be placed, and how should limited spectrum and computing be allocated?</p>
+<h4><span class="q-badge">1</span>Cooperative Autonomy</h4>
+<p class="half-q"><b>Making cooperation work.</b> What should each machine share, with whom, and when? Where should sensors be placed, and how should limited spectrum and computing be allocated?</p>
 </div>
 
 <div class="dir">
 <div class="dir-head">
     <i class="fa-solid fa-tower-broadcast dir-icon" aria-hidden="true"></i>
-    <h5>Cooperative Perception &amp; Communication</h5>
+    <h5>Cooperative Perception</h5>
     <p>Machines share what they sense over bandwidth-limited links, so that each one perceives beyond its own line of sight.</p>
-    <span class="chip">Cooperative perception</span><span class="chip">V2X</span><span class="chip">Bandwidth allocation</span><span class="chip">Evaluation</span>
+    <span class="chip">V2X communication</span><span class="chip">Task-oriented sharing</span><span class="chip">Bandwidth allocation</span><span class="chip">Evaluation</span>
 </div>
 <ul class="dir-list">
 <li>DiffAlloc, a diffusion-based bandwidth allocator for V2X cooperative perception that reaches 97.4% of oracle performance and adapts to source failures and channel degradation without retraining. <span class="keep">(<a href="https://github.com/pincanzhao/DiffAlloc">Code</a>) <span class="tag">IEEE GLOBECOM 2026</span><span class="tag award">Western Fellowship</span></span></li>
@@ -121,15 +121,15 @@
 
 <section class="half trust">
 <div class="half-head">
-<h4><span class="q-badge">2</span>Making Cooperation Trustworthy</h4>
-<p class="half-q">What happens when a teammate, or the machine itself, is faulty or malicious? How can machines owned by different organizations share data without trusting one another blindly?</p>
+<h4><span class="q-badge">2</span>Trustworthy Autonomy</h4>
+<p class="half-q"><b>Making cooperation trustworthy: resilient, secure, private, and accountable.</b> What happens when a teammate, or the machine itself, is faulty or malicious? How can machines owned by different organizations share data without trusting one another blindly?</p>
 </div>
 
 <div class="dir">
 <div class="dir-head">
     <i class="fa-solid fa-heart-pulse dir-icon" aria-hidden="true"></i>
     <h5>Resilient Cooperation</h5>
-    <p>Detecting and repairing faults and attacks inside a cooperating team, including the case in which the faulty member is the machine itself.</p>
+    <p>Cooperation that keeps working, detects the problem, and recovers when a teammate, a link, or the machine itself is faulty or compromised.</p>
     <span class="chip">Fault detection &amp; repair</span><span class="chip">Self-diagnosis</span><span class="chip">Conformal guarantees</span><span class="chip">Reputation</span>
 </div>
 <ul class="dir-list">
@@ -142,9 +142,9 @@
 <div class="dir">
 <div class="dir-head">
     <i class="fa-solid fa-shield-halved dir-icon" aria-hidden="true"></i>
-    <h5>Security, Privacy &amp; Accountability</h5>
-    <p>Authentication, privacy-preserving data sharing, and incentive and audit mechanisms that let machines owned by different organizations cooperate.</p>
-    <span class="chip">Post-quantum authentication</span><span class="chip">Private set intersection</span><span class="chip">Incentive mechanisms</span><span class="chip">Blockchain auditability</span>
+    <h5>Security &amp; Privacy</h5>
+    <p>Protection built in before anything goes wrong: authentication, privacy-preserving data sharing, and incentive and audit mechanisms that hold participants from different organizations accountable.</p>
+    <span class="chip">Post-quantum authentication</span><span class="chip">Private set intersection</span><span class="chip">Accountability &amp; incentives</span><span class="chip">Blockchain auditability</span>
 </div>
 <ul class="dir-list">
 <li>Post-quantum revocable ring signatures, plus edge-assisted batch authentication that cuts authentication delay about 30&times; versus per-message IEEE 1609.2 checks. <span class="keep"><span class="tag">IEEE TMC</span><span class="tag">IEEE ICC 2026</span></span></li>
@@ -160,7 +160,7 @@
 <!-- ========== Ongoing and Future Work ========== -->
 <h3>Ongoing and Future Work</h3>
 
-<p>My next steps carry both questions beyond connected vehicles and beyond perception accuracy.</p>
+<p>My next steps carry both parts beyond connected vehicles and beyond perception accuracy.</p>
 
 <div class="thrust-cards">
 <div class="thrust-card">

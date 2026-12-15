@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 780" font-family="Helvetica, Arial, sans-serif">
-  <title>Research overview: trustworthy cooperative autonomy for networked autonomous systems. Two complementary questions, making cooperation work (cooperative perception and communication; optimization and learning) and making cooperation trustworthy (resilient cooperation; security, privacy and accountability), sit above a street scene in which a car, a bus, a delivery robot, a roadside unit, a drone and an autonomous shuttle share sensing data over wireless links and receive trusted joint actions</title>
+  <title>Research overview: trustworthy cooperative autonomy for networked autonomous systems. Part 1, cooperative autonomy (making cooperation work), covers cooperative perception, and optimization and learning. Part 2, trustworthy autonomy (making cooperation trustworthy), covers resilient cooperation, and security and privacy. Below, a car, a bus, a delivery robot, a roadside unit, a drone and an autonomous shuttle share sensing data over wireless links and receive trusted joint actions</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#f6f9fd"/>
@@ -47,16 +47,16 @@
   <rect x="40" y="104" width="694" height="374" rx="22" fill="#ffffff" fill-opacity="0.6" stroke="#294a8b" stroke-width="2.5"/>
   <rect x="766" y="104" width="694" height="374" rx="22" fill="url(#band)"/>
   <g>
-    <circle cx="176" cy="137" r="15" fill="#2ec4b6"/>
-    <text x="176" y="143.5" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2a44">1</text>
-    <text x="203" y="146" font-size="26" font-weight="bold" letter-spacing="0.6" fill="#294a8b">MAKING COOPERATION WORK</text>
-    <text x="387" y="175" text-anchor="middle" font-size="18" fill="#44557e">what to share  ·  where to sense  ·  how to decide</text>
+    <circle cx="201" cy="137" r="15" fill="#2ec4b6"/>
+    <text x="201" y="143.5" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2a44">1</text>
+    <text x="228" y="146" font-size="26" font-weight="bold" letter-spacing="0.6" fill="#294a8b">COOPERATIVE AUTONOMY</text>
+    <text x="387" y="175" text-anchor="middle" font-size="17" fill="#44557e"><tspan font-weight="bold">making cooperation work</tspan>  ·  what to share, where to sense, how to decide</text>
   </g>
   <g>
-    <circle cx="840" cy="137" r="15" fill="#2ec4b6"/>
-    <text x="840" y="143.5" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2a44">2</text>
-    <text x="867" y="146" font-size="26" font-weight="bold" letter-spacing="0.6" fill="#ffffff">MAKING COOPERATION TRUSTWORTHY</text>
-    <text x="1113" y="175" text-anchor="middle" font-size="18" fill="#dfe9f6">whom to believe  ·  how to recover  ·  who is accountable</text>
+    <circle cx="920" cy="137" r="15" fill="#2ec4b6"/>
+    <text x="920" y="143.5" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2a44">2</text>
+    <text x="947" y="146" font-size="26" font-weight="bold" letter-spacing="0.6" fill="#ffffff">TRUSTWORTHY AUTONOMY</text>
+    <text x="1113" y="175" text-anchor="middle" font-size="17" fill="#dfe9f6"><tspan font-weight="bold">making cooperation trustworthy</tspan>  ·  resilient, secure, private, accountable</text>
   </g>
   <g>
     <rect x="60" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
@@ -81,14 +81,14 @@
       </g>
 </g>
     </g>
-    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="194" y="240">Cooperative</tspan><tspan x="194" y="264">Perception &amp;</tspan><tspan x="194" y="288">Communication</tspan></text>
+    <text font-size="22" font-weight="bold" fill="#294a8b"><tspan x="194" y="251">Cooperative</tspan><tspan x="194" y="277">Perception</tspan></text>
     <rect x="78" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
     <circle cx="86" cy="351.5" r="4" fill="#2ec4b6"/>
-    <text x="100" y="358" font-size="18" fill="#2b3558">Multi-agent sensor fusion</text>
+    <text x="100" y="358" font-size="18" fill="#2b3558">V2X networking</text>
     <circle cx="86" cy="388.5" r="4" fill="#2ec4b6"/>
-    <text x="100" y="395" font-size="18" fill="#2b3558">Task-oriented sharing</text>
+    <text x="100" y="395" font-size="18" fill="#2b3558">Task-oriented communication</text>
     <circle cx="86" cy="425.5" r="4" fill="#2ec4b6"/>
-    <text x="100" y="432" font-size="18" fill="#2b3558">V2X &amp; edge networking</text>
+    <text x="100" y="432" font-size="18" fill="#2b3558">Radio resource allocation</text>
   </g>
   <g>
     <rect x="397" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
@@ -130,14 +130,14 @@
         <circle cx="116" cy="76" r="9.5" fill="#2ec4b6"/>
 </g>
     </g>
-    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="531" y="252">Optimization</tspan><tspan x="531" y="276">&amp; Learning</tspan></text>
+    <text font-size="22" font-weight="bold" fill="#294a8b"><tspan x="531" y="251">Optimization</tspan><tspan x="531" y="277">&amp; Learning</tspan></text>
     <rect x="415" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
     <circle cx="423" cy="351.5" r="4" fill="#2ec4b6"/>
-    <text x="437" y="358" font-size="18" fill="#2b3558">Sensor deployment</text>
+    <text x="437" y="358" font-size="18" fill="#2b3558">Deployment &amp; scheduling</text>
     <circle cx="423" cy="388.5" r="4" fill="#2ec4b6"/>
-    <text x="437" y="395" font-size="18" fill="#2b3558">Resource allocation</text>
+    <text x="437" y="395" font-size="18" fill="#2b3558">Offline reinforcement learning</text>
     <circle cx="423" cy="425.5" r="4" fill="#2ec4b6"/>
-    <text x="437" y="432" font-size="18" fill="#2b3558">Reinforcement learning</text>
+    <text x="437" y="432" font-size="18" fill="#2b3558">Federated learning</text>
   </g>
   <g>
     <rect x="786" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
@@ -156,7 +156,7 @@
       <path d="M65.2,17.4 A18.5,18.5 0 1 0 65.2,38.6" fill="none" stroke="#2ec4b6" stroke-width="3" stroke-linecap="round"/>
       <path d="M69,32.8 L69.6,41.6 L61.2,39.4 Z" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="1.5" stroke-linejoin="round"/>
     </g>
-    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="920" y="252">Resilient</tspan><tspan x="920" y="276">Cooperation</tspan></text>
+    <text font-size="22" font-weight="bold" fill="#294a8b"><tspan x="920" y="251">Resilient</tspan><tspan x="920" y="277">Cooperation</tspan></text>
     <rect x="804" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
     <circle cx="812" cy="351.5" r="4" fill="#2ec4b6"/>
     <text x="826" y="358" font-size="18" fill="#2b3558">Fault &amp; attack detection</text>
@@ -177,14 +177,14 @@
         <rect x="112.9" y="443.5" width="2.2" height="7" fill="#2ec4b6"/>
       </g>
     </g>
-    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="1257" y="240">Security,</tspan><tspan x="1257" y="264">Privacy &amp;</tspan><tspan x="1257" y="288">Accountability</tspan></text>
+    <text font-size="22" font-weight="bold" fill="#294a8b"><tspan x="1257" y="251">Security</tspan><tspan x="1257" y="277">&amp; Privacy</tspan></text>
     <rect x="1141" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
     <circle cx="1149" cy="351.5" r="4" fill="#2ec4b6"/>
     <text x="1163" y="358" font-size="18" fill="#2b3558">Post-quantum authentication</text>
     <circle cx="1149" cy="388.5" r="4" fill="#2ec4b6"/>
     <text x="1163" y="395" font-size="18" fill="#2b3558">Privacy-preserving sharing</text>
     <circle cx="1149" cy="425.5" r="4" fill="#2ec4b6"/>
-    <text x="1163" y="432" font-size="18" fill="#2b3558">Incentives &amp; auditing</text>
+    <text x="1163" y="432" font-size="18" fill="#2b3558">Accountability &amp; incentives</text>
   </g>
   <g>
     <circle cx="750" cy="291" r="21" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
