@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 780" font-family="Helvetica, Arial, sans-serif">
-  <title>Research overview: three connected stages, Connected Intelligence (sense), Machine Learning (learn) and Autonomous Systems (act), rest on a Security and Privacy trust layer, above a street scene of connected vehicles, a roadside unit, a pedestrian and an autonomous shuttle linked by V2X, working toward safer, greener, more trustworthy mobility</title>
+  <title>Research overview: trustworthy cooperative autonomy for networked autonomous systems. Two complementary questions, making cooperation work (cooperative perception and communication; optimization and learning) and making cooperation trustworthy (resilient cooperation; security, privacy and accountability), sit above a street scene in which a car, a bus, a delivery robot, a roadside unit, a drone and an autonomous shuttle share sensing data over wireless links and receive trusted joint actions</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#f6f9fd"/>
@@ -36,50 +36,33 @@
 
   <rect width="1500" height="780" fill="url(#bg)"/>
   <g>
-    <line x1="40" y1="54" x2="410" y2="54" stroke="#c2d2e8" stroke-width="2"/>
-    <line x1="1090" y1="54" x2="1460" y2="54" stroke="#c2d2e8" stroke-width="2"/>
-    <circle cx="410" cy="54" r="4" fill="#2ec4b6"/>
-    <circle cx="1090" cy="54" r="4" fill="#2ec4b6"/>
-    <text x="751.75" y="60" text-anchor="middle" font-size="17" font-weight="bold" letter-spacing="3.5" fill="#44557e">SAFER, GREENER, MORE TRUSTWORTHY MOBILITY</text>
+    <line x1="40" y1="43" x2="372" y2="43" stroke="#c2d2e8" stroke-width="2"/>
+    <line x1="1128" y1="43" x2="1460" y2="43" stroke="#c2d2e8" stroke-width="2"/>
+    <circle cx="372" cy="43" r="4" fill="#2ec4b6"/>
+    <circle cx="1128" cy="43" r="4" fill="#2ec4b6"/>
+    <text x="752" y="52" text-anchor="middle" font-size="26" font-weight="bold" letter-spacing="4" fill="#1f2a44">TRUSTWORTHY COOPERATIVE AUTONOMY</text>
+    <text x="751.75" y="82" text-anchor="middle" font-size="15" font-weight="bold" letter-spacing="3.5" fill="#44557e">FOR NETWORKED AUTONOMOUS SYSTEMS</text>
   </g>
-  <rect x="40" y="84" width="1420" height="416" rx="22" fill="#ffffff" fill-opacity="0.55"/>
-  <path d="M40,380 H1460 V478 a22,22 0 0 1 -22,22 H62 a22,22 0 0 1 -22,-22 Z" fill="url(#band)"/>
-  <rect x="40" y="84" width="1420" height="416" rx="22" fill="none" stroke="url(#band)" stroke-width="2.5"/>
+
+  <rect x="40" y="104" width="694" height="374" rx="22" fill="#ffffff" fill-opacity="0.6" stroke="#294a8b" stroke-width="2.5"/>
+  <rect x="766" y="104" width="694" height="374" rx="22" fill="url(#band)"/>
   <g>
-    <path d="M114,399 L146,411 V438 Q146,466 114,481 Q82,466 82,438 V411 Z" fill="#2ec4b6"/>
-    <rect x="101" y="435" width="26" height="20" rx="4.5" fill="#1f2a44"/>
-    <path d="M106.5,435 v-6.5 a7.5,7.5 0 0 1 15,0 v6.5" fill="none" stroke="#1f2a44" stroke-width="3.8"/>
-    <circle cx="114" cy="443.5" r="2.8" fill="#2ec4b6"/>
-    <rect x="112.9" y="443.5" width="2.2" height="7" fill="#2ec4b6"/>
-    <rect x="164" y="408" width="96" height="28" rx="14" fill="#2ec4b6"/>
-    <text x="213.2" y="427.5" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="2.5" fill="#1f2a44">TRUST</text>
-    <text x="164" y="470" font-size="24" font-weight="bold" letter-spacing="0.6" fill="#ffffff">SECURITY &amp; PRIVACY</text>
-    <line x1="485" y1="404" x2="485" y2="476" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
-    <rect x="538" y="410" width="60" height="60" rx="13" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
-    <path d="M568,428.9 A14,14 0 0 1 568,451.1 A14,14 0 0 1 568,428.9 Z" fill="#2ec4b6"/>
-    <circle cx="559.5" cy="440" r="14" fill="none" stroke="#ffffff" stroke-width="2.2"/>
-    <circle cx="576.5" cy="440" r="14" fill="none" stroke="#ffffff" stroke-width="2.2"/>
-    <text font-size="19" fill="#ffffff"><tspan x="612" y="435">Private set</tspan><tspan x="612" y="459">intersection</tspan></text>
-    <rect x="834.4" y="410" width="60" height="60" rx="13" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
-    <circle cx="853.4" cy="440" r="8.5" fill="none" stroke="#ffffff" stroke-width="2.6"/>
-    <circle cx="853.4" cy="440" r="3" fill="#2ec4b6"/>
-    <path d="M861.9,440 H884.4 M874.9,440 v7.5 M882.4,440 v7.5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
-    <text font-size="19" fill="#ffffff"><tspan x="908.4" y="435">Post-quantum</tspan><tspan x="908.4" y="459">authentication</tspan></text>
-    <rect x="1151.8" y="410" width="60" height="60" rx="13" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
-    <path d="M1169.8,440 H1175.8 M1187.8,440 H1193.8" stroke="#ffffff" stroke-width="2.2"/>
-    <rect x="1157.8" y="434" width="12" height="12" rx="2.5" fill="none" stroke="#ffffff" stroke-width="2.2"/>
-    <rect x="1175.8" y="434" width="12" height="12" rx="2.5" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="2.2"/>
-    <rect x="1193.8" y="434" width="12" height="12" rx="2.5" fill="none" stroke="#ffffff" stroke-width="2.2"/>
-    <text font-size="19" fill="#ffffff"><tspan x="1225.8" y="435">Blockchain &amp;</tspan><tspan x="1225.8" y="459">zero-knowledge proofs</tspan></text>
+    <circle cx="176" cy="137" r="15" fill="#2ec4b6"/>
+    <text x="176" y="143.5" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2a44">1</text>
+    <text x="203" y="146" font-size="26" font-weight="bold" letter-spacing="0.6" fill="#294a8b">MAKING COOPERATION WORK</text>
+    <text x="387" y="175" text-anchor="middle" font-size="18" fill="#44557e">what to share  ·  where to sense  ·  how to decide</text>
   </g>
   <g>
-    <rect x="60" y="104" width="424" height="256" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
-    <rect x="224" y="122" width="96" height="28" rx="14" fill="#2ec4b6"/>
-    <text x="273.2" y="141.5" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="2.5" fill="#1f2a44">SENSE</text>
-    <text x="272.3" y="186" text-anchor="middle" font-size="24" font-weight="bold" letter-spacing="0.6" fill="#294a8b">CONNECTED INTELLIGENCE</text>
-    <rect x="248" y="198" width="48" height="4" rx="2" fill="#2ec4b6"/>
-    <rect x="82" y="218" width="136" height="120" rx="12" fill="url(#tile)"/>
-    <g transform="translate(80,218)">
+    <circle cx="840" cy="137" r="15" fill="#2ec4b6"/>
+    <text x="840" y="143.5" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2a44">2</text>
+    <text x="867" y="146" font-size="26" font-weight="bold" letter-spacing="0.6" fill="#ffffff">MAKING COOPERATION TRUSTWORTHY</text>
+    <text x="1113" y="175" text-anchor="middle" font-size="18" fill="#dfe9f6">whom to believe  ·  how to recover  ·  who is accountable</text>
+  </g>
+  <g>
+    <rect x="60" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
+    <rect x="78" y="212" width="100" height="90" rx="12" fill="url(#tile)"/>
+    <g transform="translate(78,212)">
+<g transform="translate(-1,1) scale(0.735)">
       <g>
         <g fill="none" stroke="#2ec4b6" stroke-width="2.5" stroke-linecap="round">
           <path d="M62.2,26.2 A11,11 0 0 1 77.8,26.2"/>
@@ -96,22 +79,22 @@
         <use xlink:href="#sedan" transform="translate(83.6,86) scale(0.36)"/>
         <line x1="8" y1="107.5" x2="132" y2="107.5" stroke="#c2d2e8" stroke-width="2.5" stroke-linecap="round"/>
       </g>
+</g>
     </g>
-    <circle cx="236" cy="242.5" r="4" fill="#2ec4b6"/>
-    <text x="248" y="249" font-size="19" fill="#2b3558">Cooperative perception</text>
-    <circle cx="236" cy="278.5" r="4" fill="#2ec4b6"/>
-    <text x="248" y="285" font-size="19" fill="#2b3558">V2X networking</text>
-    <circle cx="236" cy="314.5" r="4" fill="#2ec4b6"/>
-    <text x="248" y="321" font-size="19" fill="#2b3558">Edge intelligence</text>
+    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="194" y="240">Cooperative</tspan><tspan x="194" y="264">Perception &amp;</tspan><tspan x="194" y="288">Communication</tspan></text>
+    <rect x="78" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
+    <circle cx="86" cy="351.5" r="4" fill="#2ec4b6"/>
+    <text x="100" y="358" font-size="18" fill="#2b3558">Multi-agent sensor fusion</text>
+    <circle cx="86" cy="388.5" r="4" fill="#2ec4b6"/>
+    <text x="100" y="395" font-size="18" fill="#2b3558">Task-oriented sharing</text>
+    <circle cx="86" cy="425.5" r="4" fill="#2ec4b6"/>
+    <text x="100" y="432" font-size="18" fill="#2b3558">V2X &amp; edge networking</text>
   </g>
   <g>
-    <rect x="538" y="104" width="424" height="256" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
-    <rect x="702" y="122" width="96" height="28" rx="14" fill="#2ec4b6"/>
-    <text x="751.2" y="141.5" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="2.5" fill="#1f2a44">LEARN</text>
-    <text x="750.3" y="186" text-anchor="middle" font-size="24" font-weight="bold" letter-spacing="0.6" fill="#294a8b">MACHINE LEARNING</text>
-    <rect x="726" y="198" width="48" height="4" rx="2" fill="#2ec4b6"/>
-    <rect x="560" y="218" width="136" height="120" rx="12" fill="url(#tile)"/>
-    <g transform="translate(558,218)">
+    <rect x="397" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
+    <rect x="415" y="212" width="100" height="90" rx="12" fill="url(#tile)"/>
+    <g transform="translate(415,212)">
+<g transform="translate(-1,1) scale(0.735)">
       <g stroke="#294a8b" stroke-width="1.6" stroke-opacity="0.4">
         <line x1="24" y1="32" x2="70" y2="21"/>
         <line x1="24" y1="32" x2="70" y2="47"/>
@@ -145,64 +128,67 @@
         </g>
         <circle cx="116" cy="44" r="9.5" fill="#2ec4b6"/>
         <circle cx="116" cy="76" r="9.5" fill="#2ec4b6"/>
+</g>
     </g>
-    <circle cx="714" cy="242.5" r="4" fill="#2ec4b6"/>
-    <text x="726" y="249" font-size="19" fill="#2b3558">Reinforcement learning</text>
-    <circle cx="714" cy="278.5" r="4" fill="#2ec4b6"/>
-    <text x="726" y="285" font-size="19" fill="#2b3558">Transformers &amp; diffusion</text>
-    <circle cx="714" cy="314.5" r="4" fill="#2ec4b6"/>
-    <text x="726" y="321" font-size="19" fill="#2b3558">Federated learning</text>
+    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="531" y="252">Optimization</tspan><tspan x="531" y="276">&amp; Learning</tspan></text>
+    <rect x="415" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
+    <circle cx="423" cy="351.5" r="4" fill="#2ec4b6"/>
+    <text x="437" y="358" font-size="18" fill="#2b3558">Sensor deployment</text>
+    <circle cx="423" cy="388.5" r="4" fill="#2ec4b6"/>
+    <text x="437" y="395" font-size="18" fill="#2b3558">Resource allocation</text>
+    <circle cx="423" cy="425.5" r="4" fill="#2ec4b6"/>
+    <text x="437" y="432" font-size="18" fill="#2b3558">Reinforcement learning</text>
   </g>
   <g>
-    <rect x="1016" y="104" width="424" height="256" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
-    <rect x="1180" y="122" width="96" height="28" rx="14" fill="#2ec4b6"/>
-    <text x="1229.2" y="141.5" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="2.5" fill="#1f2a44">ACT</text>
-    <text x="1228.3" y="186" text-anchor="middle" font-size="24" font-weight="bold" letter-spacing="0.6" fill="#294a8b">AUTONOMOUS SYSTEMS</text>
-    <rect x="1204" y="198" width="48" height="4" rx="2" fill="#2ec4b6"/>
-    <rect x="1038" y="218" width="136" height="120" rx="12" fill="url(#tile)"/>
-    <g transform="translate(1036,218)">
-      <g>
-        <line x1="20" y1="12" x2="20" y2="108" stroke="#5d6e8a" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
-        <line x1="120" y1="12" x2="120" y2="108" stroke="#5d6e8a" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
-        <line x1="70" y1="14" x2="70" y2="108" stroke="#5d6e8a" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="9 8"/>
-        <path d="M46,16 L59,38 H33 Z" fill="#f2b35c" stroke="#f2b35c" stroke-width="4" stroke-linejoin="round"/>
-        <rect x="44.5" y="21" width="3" height="10" rx="1.5" fill="#1f2a44"/>
-        <circle cx="46" cy="35" r="2" fill="#1f2a44"/>
-        <path d="M46,68 C46,52 94,50 94,30" fill="none" stroke="#2ec4b6" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M85.5,31 L94,15 L102.5,31 Z" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="1.5" stroke-linejoin="round"/>
-        <rect x="32.5" y="71" width="27" height="39" rx="8.5" fill="#294a8b"/>
-        <rect x="37" y="79" width="18" height="9" rx="3" fill="#dfe9f6"/>
-        <rect x="38.5" y="99" width="15" height="5" rx="2" fill="#dfe9f6" fill-opacity="0.7"/>
+    <rect x="786" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
+    <rect x="804" y="212" width="100" height="90" rx="12" fill="url(#tile)"/>
+    <g transform="translate(804,212)">
+      <g stroke="#294a8b" stroke-opacity="0.45" stroke-width="2.4">
+        <line x1="26" y1="66" x2="74" y2="66"/><line x1="26" y1="66" x2="50" y2="28"/><line x1="74" y1="66" x2="50" y2="28"/>
+      </g>
+      <circle cx="26" cy="66" r="10.5" fill="#294a8b"/>
+      <circle cx="74" cy="66" r="10.5" fill="#294a8b"/>
+      <path d="M21.5,66 l3.3,3.4 l6,-6.6" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M69.5,66 l3.3,3.4 l6,-6.6" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="50" cy="28" r="13" fill="#f2b35c"/>
+      <rect x="48.5" y="20" width="3" height="10" rx="1.5" fill="#1f2a44"/>
+      <circle cx="50" cy="34" r="2" fill="#1f2a44"/>
+      <path d="M65.2,17.4 A18.5,18.5 0 1 0 65.2,38.6" fill="none" stroke="#2ec4b6" stroke-width="3" stroke-linecap="round"/>
+      <path d="M69,32.8 L69.6,41.6 L61.2,39.4 Z" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="920" y="252">Resilient</tspan><tspan x="920" y="276">Cooperation</tspan></text>
+    <rect x="804" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
+    <circle cx="812" cy="351.5" r="4" fill="#2ec4b6"/>
+    <text x="826" y="358" font-size="18" fill="#2b3558">Fault &amp; attack detection</text>
+    <circle cx="812" cy="388.5" r="4" fill="#2ec4b6"/>
+    <text x="826" y="395" font-size="18" fill="#2b3558">Self-diagnosis &amp; repair</text>
+    <circle cx="812" cy="425.5" r="4" fill="#2ec4b6"/>
+    <text x="826" y="432" font-size="18" fill="#2b3558">Statistical guarantees</text>
+  </g>
+  <g>
+    <rect x="1123" y="194" width="317" height="264" rx="16" fill="#ffffff" stroke="#c2d2e8" stroke-width="1.5" filter="url(#soft)"/>
+    <rect x="1141" y="212" width="100" height="90" rx="12" fill="url(#tile)"/>
+    <g transform="translate(1141,212)">
+      <g transform="translate(-41.2,-307) scale(0.8)">
+        <path d="M114,399 L146,411 V438 Q146,466 114,481 Q82,466 82,438 V411 Z" fill="#2ec4b6"/>
+        <rect x="101" y="435" width="26" height="20" rx="4.5" fill="#1f2a44"/>
+        <path d="M106.5,435 v-6.5 a7.5,7.5 0 0 1 15,0 v6.5" fill="none" stroke="#1f2a44" stroke-width="3.8"/>
+        <circle cx="114" cy="443.5" r="2.8" fill="#2ec4b6"/>
+        <rect x="112.9" y="443.5" width="2.2" height="7" fill="#2ec4b6"/>
       </g>
     </g>
-    <circle cx="1192" cy="242.5" r="4" fill="#2ec4b6"/>
-    <text x="1204" y="249" font-size="19" fill="#2b3558">Multi-sensor fusion</text>
-    <circle cx="1192" cy="278.5" r="4" fill="#2ec4b6"/>
-    <text x="1204" y="285" font-size="19" fill="#2b3558">Decision-making</text>
-    <circle cx="1192" cy="314.5" r="4" fill="#2ec4b6"/>
-    <text x="1204" y="321" font-size="19" fill="#2b3558">Fault detection &amp; repair</text>
+    <text font-size="20" font-weight="bold" fill="#294a8b"><tspan x="1257" y="240">Security,</tspan><tspan x="1257" y="264">Privacy &amp;</tspan><tspan x="1257" y="288">Accountability</tspan></text>
+    <rect x="1141" y="318" width="48" height="4" rx="2" fill="#2ec4b6"/>
+    <circle cx="1149" cy="351.5" r="4" fill="#2ec4b6"/>
+    <text x="1163" y="358" font-size="18" fill="#2b3558">Post-quantum authentication</text>
+    <circle cx="1149" cy="388.5" r="4" fill="#2ec4b6"/>
+    <text x="1163" y="395" font-size="18" fill="#2b3558">Privacy-preserving sharing</text>
+    <circle cx="1149" cy="425.5" r="4" fill="#2ec4b6"/>
+    <text x="1163" y="432" font-size="18" fill="#2b3558">Incentives &amp; auditing</text>
   </g>
   <g>
-    <line x1="272" y1="361" x2="272" y2="380" stroke="#2ec4b6" stroke-width="3.5"/>
-    <circle cx="272" cy="380" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
-  </g>
-  <g>
-    <line x1="750" y1="361" x2="750" y2="380" stroke="#2ec4b6" stroke-width="3.5"/>
-    <circle cx="750" cy="380" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
-  </g>
-  <g>
-    <line x1="1228" y1="361" x2="1228" y2="380" stroke="#2ec4b6" stroke-width="3.5"/>
-    <circle cx="1228" cy="380" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
-  </g>
-  <g>
-    <line x1="484" y1="232" x2="538" y2="232" stroke="#294a8b" stroke-width="2.5"/>
-    <circle cx="511" cy="232" r="19" fill="#294a8b"/>
-    <path d="M503,232 H518 M512.5,225.5 L519,232 L512.5,238.5" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g>
-    <line x1="962" y1="232" x2="1016" y2="232" stroke="#294a8b" stroke-width="2.5"/>
-    <circle cx="989" cy="232" r="19" fill="#294a8b"/>
-    <path d="M981,232 H996 M990.5,225.5 L997,232 L990.5,238.5" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="750" cy="291" r="21" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
+    <path d="M740,291 H760 M750,281 V301" fill="none" stroke="#1f2a44" stroke-width="3.4" stroke-linecap="round"/>
   </g>
   <g fill="#c2d2e8" fill-opacity="0.45">
     <rect x="48" y="666" width="40" height="50"/>
@@ -242,9 +228,11 @@
   <g fill="none" stroke="#2ec4b6" stroke-width="2.5" stroke-dasharray="8 6" stroke-linecap="round">
     <path d="M279,636 Q396,572 513,607"/>
     <path d="M527,606 Q636,548 741,574"/>
-    <path d="M779,574 Q1010,520 1211,628.1"/>
+    <path d="M716,641 Q728,614 748,600"/>
+    <path d="M781,562 Q836,536 888,548"/>
+    <path d="M972,548 Q1108,538 1211,628.1"/>
   </g>
-  <text x="636" y="550" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="1" fill="#1e8d82">V2X</text>
+  <text x="636" y="549" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="0.6" fill="#1e8d82">wireless links</text>
   <g transform="translate(191.5,651.6) scale(1.15)">
     <line x1="70" y1="4" x2="70" y2="-7" stroke="#294a8b" stroke-width="2.5"/>
     <circle cx="70" cy="-11" r="5" fill="#2ec4b6"/>
@@ -264,6 +252,17 @@
     <circle cx="42" cy="68" r="12" fill="#1f2a44"/><circle cx="42" cy="68" r="5" fill="#c2d2e8"/>
     <circle cx="148" cy="68" r="12" fill="#1f2a44"/><circle cx="148" cy="68" r="5" fill="#c2d2e8"/>
   </g>
+  <g transform="translate(648,654)">
+    <line x1="66" y1="14" x2="66" y2="-6" stroke="#294a8b" stroke-width="2.5"/>
+    <circle cx="66" cy="-10" r="4.5" fill="#2ec4b6"/>
+    <rect x="0" y="12" width="78" height="38" rx="13" fill="#294a8b"/>
+    <rect x="0" y="27" width="78" height="5" fill="#2ec4b6"/>
+    <rect x="52" y="17" width="18" height="7" rx="3.5" fill="#dfe9f6"/>
+    <rect x="72" y="36" width="5" height="7" rx="2" fill="#f2b35c"/>
+    <circle cx="15" cy="53" r="9" fill="#1f2a44"/><circle cx="15" cy="53" r="3.6" fill="#c2d2e8"/>
+    <circle cx="39" cy="53" r="9" fill="#1f2a44"/><circle cx="39" cy="53" r="3.6" fill="#c2d2e8"/>
+    <circle cx="63" cy="53" r="9" fill="#1f2a44"/><circle cx="63" cy="53" r="3.6" fill="#c2d2e8"/>
+  </g>
   <g>
     <rect x="773" y="676" width="26" height="40" rx="3.5" fill="#2b3558"/>
     <circle cx="781" cy="686" r="2.8" fill="#2ec4b6"/><circle cx="791" cy="686" r="2.8" fill="#2ec4b6"/>
@@ -276,6 +275,15 @@
       <path d="M745.9,545.9 A20,20 0 0 1 774.1,545.9"/>
       <path d="M739.5,539.5 A29,29 0 0 1 780.5,539.5"/>
     </g>
+  </g>
+  <g transform="translate(930,552) scale(1.25)">
+    <ellipse cx="-30" cy="-11" rx="17" ry="3.2" fill="#2ec4b6" fill-opacity="0.85"/>
+    <ellipse cx="30" cy="-11" rx="17" ry="3.2" fill="#2ec4b6" fill-opacity="0.85"/>
+    <path d="M-30,0 V-10 M30,0 V-10" stroke="#294a8b" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="-31" y1="0" x2="31" y2="0" stroke="#294a8b" stroke-width="4.2" stroke-linecap="round"/>
+    <rect x="-15" y="-8" width="30" height="17" rx="7" fill="#294a8b"/>
+    <path d="M-9,8 L-14,18 M9,8 L14,18" stroke="#294a8b" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="0" cy="12" r="4.6" fill="#1f2a44"/><circle cx="0" cy="12" r="1.8" fill="#2ec4b6"/>
   </g>
   <g transform="translate(984.5,716) scale(1.15)">
     <g fill="none" stroke="#2b3558" stroke-linecap="round">
@@ -306,13 +314,13 @@
     <path d="M1335.4,658.2 A31,31 0 0 1 1335.4,693.8" stroke-opacity="0.6"/>
   </g>
   <g>
-    <line x1="272" y1="622" x2="272" y2="526" stroke="#2ec4b6" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M262,528 L272,511 L282,528 Z" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="2" stroke-linejoin="round"/>
-    <circle cx="272" cy="500" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
-    <text x="292" y="572" font-size="18" font-weight="bold" fill="#1e8d82">sensing data</text>
-    <line x1="1228" y1="508" x2="1228" y2="600" stroke="#2ec4b6" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="272" y1="622" x2="272" y2="504" stroke="#2ec4b6" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M262,506 L272,489 L282,506 Z" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="272" cy="478" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
+    <text x="292" y="560" font-size="18" font-weight="bold" fill="#1e8d82">shared sensing data</text>
+    <line x1="1228" y1="486" x2="1228" y2="600" stroke="#2ec4b6" stroke-width="3.5" stroke-linecap="round"/>
     <path d="M1218,598 L1228,615 L1238,598 Z" fill="#2ec4b6" stroke="#2ec4b6" stroke-width="2" stroke-linejoin="round"/>
-    <circle cx="1228" cy="500" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
-    <text x="1248" y="572" font-size="18" font-weight="bold" fill="#1e8d82">safe actions</text>
+    <circle cx="1228" cy="478" r="7" fill="#ffffff" stroke="#2ec4b6" stroke-width="3"/>
+    <text x="1248" y="548" font-size="18" font-weight="bold" fill="#1e8d82">trusted joint actions</text>
   </g>
 </svg>
